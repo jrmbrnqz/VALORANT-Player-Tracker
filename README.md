@@ -130,7 +130,7 @@ Both slicers interact with the dashboard's KPI cards and visualizations, allowin
 Clone the repository to your local machine:
 
 ```bash 
-git clone <url>
+git clone https://github.com/jrmbrnqz/VALORANT-Player-Tracker.git
 ```
 
 Navigate to the project directory:
