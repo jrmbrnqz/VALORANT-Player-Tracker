@@ -100,6 +100,8 @@ Additional fields include: match information, event, stage, team, opponent, map,
 
 The Power BI dashboard provides an interactive overview of zekken's professional VALORANT performance throughout the selected match period.
 
+![VALORANT_Player_Performance_Tracker_Dashboard](images/dashboard_preview.png)
+
 ### Key Performance Indicators (KPIs)
 
 - **Average ACS:** 211.32
