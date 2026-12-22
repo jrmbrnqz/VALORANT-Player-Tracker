@@ -38,6 +38,9 @@ VALORANT-Player-Tracker/
 │   └── processed/
 │       └── zekken_player_stats.csv
 │
+├── images/
+│   └── dashboard_preview.png
+│
 ├── notebooks/
 │   └── vlr_api_notebook.ipynb
 │
@@ -58,6 +61,7 @@ VALORANT-Player-Tracker/
 ### Directory Description
 
 - **data/processed/** - Stores the cleaned and processed player statistics dataset.
+- **images/** - Contains screenshots of the Power BI dashboard displayed in this README.
 - **notebooks/** - Contains the Jupyter notebook documenting API exploration.
 - **powerbi/** - Contains the Power BI dashboard file.
 - **scripts/** - Contains Python scripts for environment verification, API inspection, data extraction, and data quality checks.
@@ -66,7 +70,7 @@ VALORANT-Player-Tracker/
 
 ## Dataset Description
 
-The dataset contains professional VALORANT match statistics retrieved from VLR.gg using the VLRDevAPI Python package.
+The dataset contains performance statistics for zekken across 20 recent matches, covering the period from May 2 to August 31, 2026. These matches produced 47 map-level records, with each row representing the player's performance on a specific map. Data  retrieved from VLR.gg using the VLRDevAPI Python package.
 
 ### Details
 
@@ -76,7 +80,7 @@ The dataset contains professional VALORANT match statistics retrieved from VLR.g
 | Player ID | 4004 |
 | Matches Retrieved | 20 |
 | Total Records | 47 map-level records |
-| Data Period | May – August 2026 |
+| Data Period | May 2 – August 31 2026 |
 | Data Format | CSV |
 | Data Grain | One record per player per map |
 
@@ -87,12 +91,12 @@ The dataset includes the following player performance metrics.
 - Rating
 - Average Combat Score (ACS)
 - Kills, Deaths, and Assists
-- Kill/Death Difference
+- Kill/Death Difference (KD Difference)
 - Kill, Assist, Survive, and Trade Percentage (KAST)
 - Average Damage per Round (ADR)
-- Headshot Percentage
+- Headshot Percentage (HS%)
 - First Kills and First Deaths
-- First Kill/First Death Difference
+- First Kill/First Death Difference (FK/FD Difference)
 
 Additional fields include: match information, event, stage, team, opponent, map, and agent.
 
@@ -100,7 +104,7 @@ Additional fields include: match information, event, stage, team, opponent, map,
 
 The Power BI dashboard provides an interactive overview of zekken's professional VALORANT performance throughout the selected match period.
 
-![VALORANT_Player_Performance_Tracker_Dashboard](images/dashboard_preview.png)
+![VALORANT_Player_Performance_Tracker_Dashboard](images/)
 
 ### Key Performance Indicators (KPIs)
 
@@ -173,7 +177,7 @@ python scripts/verify_environment.py
 
 ### 5. Extract Player Statistics
 
-Run the extraction script to retrieve the selected player's 20 most recent matches :
+Run the extraction script to retrieve the selected player's 20 most recent matches:
 
 ```bash
 python scripts/extract_player_stats.py
@@ -203,6 +207,7 @@ Open the Power BI file located in the `powerbi/` directory:
 - The analysis is only limited to 20 retrieved matches.
 - The dashboard uses historical match data and does not provide real-time updates.
 - The dataset depends on the availability and structure of data provided by VLR.gg through VLRDevAPI.
+- Performance averages are calculated using map-level records rather than match-level aggregates.
 
 ### Future Improvements
 
